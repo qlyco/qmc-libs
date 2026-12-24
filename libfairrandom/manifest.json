@@ -1,0 +1,7 @@
+{
+  "description": "A random number from a fair dice roll",
+  "files": [
+    "manifest.json",
+    "lib.lua"
+  ]
+}

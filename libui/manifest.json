@@ -1,0 +1,16 @@
+{
+  "description": "Buttons, lists, menus and more",
+  "files": [
+    "manifest.json",
+    "buttons.lua",
+    "labels.lua",
+    "lib.lua",
+    "lists.lua",
+    "pointer.lua",
+    "popups.lua",
+    "sliders.lua",
+    "style.lua",
+    "text_box.lua",
+    "typing.lua"
+  ]
+}

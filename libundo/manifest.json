@@ -1,0 +1,7 @@
+{
+  "description": "Undo and redo",
+  "files": [
+    "manifest.json",
+    "lib.lua"
+  ]
+}

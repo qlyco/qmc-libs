@@ -1,0 +1,7 @@
+{
+  "description": "Turns, scales and skews sprites",
+  "files": [
+    "manifest.json",
+    "lib.lua"
+  ]
+}

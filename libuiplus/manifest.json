@@ -1,0 +1,14 @@
+{
+  "description": "Menus, save dialogs and zoom for libui",
+  "files": [
+    "manifest.json",
+    "lib.lua",
+    "menus.lua",
+    "saving.lua",
+    "sizes.lua",
+    "view.lua"
+  ],
+  "needs": [
+    "qlycoworks.com/qmc-libs/libui"
+  ]
+}

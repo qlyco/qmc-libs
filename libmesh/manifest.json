@@ -1,0 +1,7 @@
+{
+  "description": "Turns, scales and skews meshes",
+  "files": [
+    "manifest.json",
+    "lib.lua"
+  ]
+}

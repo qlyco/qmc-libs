@@ -1,0 +1,7 @@
+{
+  "description": "Draws sprites in a 3D world",
+  "files": [
+    "manifest.json",
+    "lib.lua"
+  ]
+}

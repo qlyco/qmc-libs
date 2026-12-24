@@ -1,0 +1,12 @@
+{
+  "packages": {
+    "libfairrandom": "A random number from a fair dice roll",
+    "libmesh": "Turns, scales and skews meshes",
+    "libobj": "Loads 3D models from OBJ files",
+    "libspr2d": "Turns, scales and skews sprites",
+    "libspr3d": "Draws sprites in a 3D world",
+    "libui": "Buttons, lists, menus and more",
+    "libuiplus": "Menus, save dialogs and zoom for libui",
+    "libundo": "Undo and redo"
+  }
+}
