@@ -1,6 +1,7 @@
 -- Axis-aligned bounding boxes, in 2D or 3D.
 -- A box has x, y, width and height, and in 3D also z and depth. x, y and z are its lowest values.
 -- https://en.wikipedia.org/wiki/Minimum_bounding_box#Axis-aligned_minimum_bounding_box
+-- https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_collision_detection
 local AXES = { "x", "y", "z" }
 local SIZES = { x = "width", y = "height", z = "depth" }
 
