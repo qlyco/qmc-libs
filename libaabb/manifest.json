@@ -1,0 +1,7 @@
+{
+  "description": "Collisions of axis-aligned bounding boxes",
+  "files": [
+    "manifest.json",
+    "lib.lua"
+  ]
+}

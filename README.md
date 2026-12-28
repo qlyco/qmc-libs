@@ -17,7 +17,7 @@ In qmc, `pkg install qlycoworks.com/qmc-libs/libundo` gets it, and `include("lib
 | `libmesh` | `drawrotated`, `drawscaled` and `drawskewed` are short versions of `drawmesh` |
 | `libundo` | Remembers changes, to go back and forward |
 | `libfairrandom` | `number()` returns a random number, chosen by a fair dice roll |
-| `libobj` | Loads 3D models from OBJ files as vertices and triangles, to draw them yourself |
+| `libaabb` | Collisions of boxes, in 2D and 3D. The functions are below |
 
 ## libui
 
@@ -82,5 +82,16 @@ Load it with `local uiplus = include("libuiplus")`. It needs `ui.start()` and `u
 | `view.fit(area, width, height)` | Zooms to show the whole picture |
 | `view.draw_grid(area, width, height, step_x, step_y, color)` | Draws grid lines |
 | `view.zoom_buttons(area, x, y)` | Shows the zoom with two buttons |
+
+## libaabb
+
+Load it with `local aabb = include("libaabb")`. A box is like `{ x = 10, y = 20, width = 16, height = 16 }`, and in 3D it also has `z` and `depth`.
+
+| Function | |
+|---|---|
+| `aabb.overlaps(first, second)` | Do two boxes overlap? |
+| `aabb.contains(box, x, y, z)` | Is a point inside of the box? |
+| `aabb.move(box, walls, step_x, step_y, step_z)` | Moves the box until it touches one of the walls, a list of boxes. Returns true or false for each axis that was blocked |
+| `aabb.from_mesh(mesh)` | Returns the box around a mesh |
 
 After a change, run `pkg pack` on the package and then on this folder. qmc downloads the files from GitHub Pages.

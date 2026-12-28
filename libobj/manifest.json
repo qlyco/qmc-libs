@@ -1,7 +1,0 @@
-{
-  "description": "Loads 3D models from OBJ files",
-  "files": [
-    "manifest.json",
-    "lib.lua"
-  ]
-}
